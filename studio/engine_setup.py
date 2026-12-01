@@ -48,13 +48,13 @@ class EngineSetup(QDialog):
         layout.addLayout(bar)
         self.choose = button("使用已有引擎", self.use_existing, "TextButton")
         self.start = button("下载并准备", self.download, "Primary")
-        self.done = button("关闭", self.reject, "TextButton")
-        for control in (self.choose, self.start, self.done):
+        self.close_button = button("关闭", self.reject, "TextButton")
+        for control in (self.choose, self.start, self.close_button):
             bar.addWidget(control)
         self.process = QProcess(self)
         self.process.setProcessChannelMode(QProcess.ProcessChannelMode.MergedChannels)
         self.process.readyReadStandardOutput.connect(self.read)
-        self.process.finished.connect(self.finished)
+        self.process.finished.connect(self.install_finished)
         self.process.errorOccurred.connect(lambda _: self.status.setText(self.process.errorString()))
 
     def use_existing(self):
@@ -96,19 +96,19 @@ class EngineSetup(QDialog):
             self.status.setText("正在准备本地计算环境。大文件下载中断后可重试。")
             self.start.setEnabled(False)
             self.choose.setEnabled(False)
-            self.done.setEnabled(False)
+            self.close_button.setEnabled(False)
 
     def read(self):
         chunk = bytes(self.process.readAllStandardOutput()).decode("utf-8", errors="replace").rstrip()
         if chunk:
             self.log.appendPlainText(chunk)
 
-    def finished(self, code, _status):
+    def install_finished(self, code, _status):
         self.read()
         self.status.setText("计算环境已就绪。返回后点击「开始设计」。" if code == 0 else "安装未完成，可查看上方日志并重试。")
         self.start.setEnabled(code != 0)
         self.choose.setEnabled(True)
-        self.done.setEnabled(True)
+        self.close_button.setEnabled(True)
 
     def reject(self):
         if self.process.state() == QProcess.ProcessState.NotRunning:
