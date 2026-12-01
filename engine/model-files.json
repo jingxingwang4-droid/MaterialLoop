@@ -1,0 +1,114 @@
+[
+  {
+    "component": "sequence",
+    "path": ".tools/ProteinMPNN/vanilla_model_weights/v_48_020.pt",
+    "bytes": 6681301,
+    "sha256": "c9cb4a671d79604111231f8dbfc7c590e06f1197453b7a6854ac6661a642f5bd",
+    "url": "https://raw.githubusercontent.com/dauparas/ProteinMPNN/8907e6671bfbfc92303b5f79c4b5e6ce47cdef57/vanilla_model_weights/v_48_020.pt"
+  },
+  {
+    "component": "structure",
+    "path": "models/boltz/boltz2_conf.ckpt",
+    "bytes": 2286561469,
+    "sha256": "090e82ac8c92f5e943fa1b39e7410a44027bea7243c0bbb3caa67a77fc1428e1",
+    "url": "https://huggingface.co/boltz-community/boltz-2/resolve/6fdef46d763fee7fbb83ca5501ccceff43b85607/boltz2_conf.ckpt"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/model-00002-of-00004.safetensors",
+    "bytes": 4947385152,
+    "sha256": "ec29bdc41e0752037674bc3f8841153902fbf4d4d66c42daa3f3073d64c4012c",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/model-00002-of-00004.safetensors"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/model-00003-of-00004.safetensors",
+    "bytes": 4888752920,
+    "sha256": "818ab00940cbae1925556b2c88175c4ce22e442e81ac985f361814279db670d6",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/model-00003-of-00004.safetensors"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/model-00001-of-00004.safetensors",
+    "bytes": 4598681072,
+    "sha256": "e716d1689cc5cfe7bd725e89292765bdddd2287c562146b3ca6ca3a0d1271833",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/model-00001-of-00004.safetensors"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/model-00004-of-00004.safetensors",
+    "bytes": 796452728,
+    "sha256": "fc328b3ba51ecea4af80ef32dd7ba83ff740e8e9a5d63da428a10ebe195942dd",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/model-00004-of-00004.safetensors"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/tokenizer.json",
+    "bytes": 11421896,
+    "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/tokenizer.json"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/vocab.json",
+    "bytes": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/vocab.json"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/merges.txt",
+    "bytes": 1671853,
+    "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/merges.txt"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/model.safetensors.index.json",
+    "bytes": 27788,
+    "sha256": "ee137bb8cca318defd36b00bfb9fe76f4f6c8cb47f8506afa5d8c4ba57cfea53",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/model.safetensors.index.json"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/tokenizer_config.json",
+    "bytes": 4686,
+    "sha256": "0a04a9d7d4a62b28482bdfe726c122756de85714fb64166ace92ae75b8f57614",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/tokenizer_config.json"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/config.json",
+    "bytes": 1318,
+    "sha256": "c254851cf3607904f27ef4111ee31a7e77a3c0cc9db8300b04599ef81e375752",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/config.json"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/special_tokens_map.json",
+    "bytes": 613,
+    "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/special_tokens_map.json"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/added_tokens.json",
+    "bytes": 605,
+    "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/added_tokens.json"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/generation_config.json",
+    "bytes": 243,
+    "sha256": "56bcea7e8cc49dfa450ce7cdaf629a8dd0fc15b4aabf958d03db53f48be56ce1",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/generation_config.json"
+  },
+  {
+    "component": "agent",
+    "path": "models/protocycle/chat_template.jinja",
+    "bytes": 2507,
+    "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "url": "https://huggingface.co/Huggggooo/ProtoCycle-7B/resolve/9ff14bdff5196c2a23025e1064d0fbc94c504e8b/chat_template.jinja"
+  }
+]

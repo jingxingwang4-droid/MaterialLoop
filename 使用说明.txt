@@ -1,0 +1,12 @@
+MaterialLoop Studio · Windows x64
+
+完整解压 ZIP，双击 MaterialLoop Studio.exe。将 engine 文件夹保留在 EXE 旁。
+默认包含两套 T33 骨架。鼠标左键旋转，右键平移，滚轮缩放，数字键 1–4 切换表示。
+
+点击「新建设计」，选择骨架、模式和预算，再点击「开始设计」。
+首次计算可在窗口中下载匹配的引擎依赖与模型，也可选择已有的完整 engine 文件夹。
+CPU 模式只生成序列。GPU Agent 模式需要兼容 CUDA 12.8 的 NVIDIA 驱动，并预测结构。
+首次下载需要网络。完整 GPU 模式的模型约 16.3 GiB，另需依赖和临时下载空间。
+准备完成后点击「开始设计」，在「Agent → 工作台任务」查看进度。
+从候选库可查看预测结构，并导出 FASTA、评分和已有的 mmCIF。
+任务与日志保存在当前用户的 %LOCALAPPDATA%\MaterialLoop Studio\workspace。

@@ -1,0 +1,33 @@
+experiment_id: formal_hexamer_v1
+scope: hexamer
+scaffold_count: 1
+formal_frozen: true
+experiment:
+  rounds: 3
+  generated_per_round: 12
+  predicted_per_round: 4
+  seeds: [27]
+mpnn:
+  model_name: v_48_020
+  batch_size: 2
+boltz:
+  recycling_steps: 2
+  sampling_steps: 100
+  kernels: false
+evaluation:
+  iptm_metric: target_chain_pairs
+  low_plddt: 0.70
+  clash_distance_angstrom: 1.4
+  max_clash_pairs: 8
+policy:
+  initial_temperature: 0.25
+  refine_temperature: 0.15
+  repair_f1: 0.50
+  preserve_rmsd: 5.0
+  max_new_tokens: 256
+retrospective:
+  pairs: 6
+  seed: 7129
+review:
+  count_per_strategy: 1
+  seed: 3817

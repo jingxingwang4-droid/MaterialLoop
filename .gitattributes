@@ -1,0 +1,11 @@
+* text=auto
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.png binary
+*.ico binary
+*.mp4 binary
+*.docx binary
+*.pptx binary
+*.zip binary
+*.npz binary

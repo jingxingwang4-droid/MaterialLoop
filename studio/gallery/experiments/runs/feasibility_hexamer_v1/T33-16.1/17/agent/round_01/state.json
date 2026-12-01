@@ -1,0 +1,83 @@
+{
+  "scaffold_id": "T33-16.1",
+  "round": 1,
+  "remaining_budget": 2,
+  "parents": {},
+  "allowed_positions": {
+    "A": [
+      12,
+      13,
+      16,
+      17,
+      20,
+      21,
+      24,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "B": [
+      15,
+      18,
+      19,
+      22,
+      23,
+      25,
+      26,
+      29,
+      30,
+      36,
+      50,
+      53,
+      76,
+      79,
+      80,
+      83,
+      87,
+      88
+    ]
+  },
+  "core_positions": {
+    "A": [
+      12,
+      13,
+      17,
+      20,
+      21,
+      24,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "B": [
+      18,
+      19,
+      22,
+      23,
+      25,
+      26,
+      29,
+      30,
+      50,
+      80,
+      87,
+      88
+    ]
+  },
+  "previous_rounds": {},
+  "historical_diversity": {
+    "unique_sequences": 0,
+    "submitted_sequences": 0,
+    "unique_fraction": null,
+    "mean_pairwise_mutable_fraction": null
+  },
+  "last_action": null,
+  "last_action_fallback": null
+}

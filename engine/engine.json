@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "scaffolds": [
+    "T33-16.1",
+    "T33-17.1"
+  ],
+  "ProteinMPNN": "dauparas/ProteinMPNN · v_48_020",
+  "Boltz-2": "boltz-community/boltz-2",
+  "ProtoCycle": "Huggggooo/ProtoCycle-7B",
+  "network": "offline",
+  "proteinmpnn_revision": "8907e6671bfbfc92303b5f79c4b5e6ce47cdef57",
+  "windows_adaptations": [
+    "explicit CPU device",
+    "embedded upstream Git revision",
+    "portable path separators"
+  ],
+  "boltz_revision": "6fdef46d763fee7fbb83ca5501ccceff43b85607",
+  "protocycle_revision": "9ff14bdff5196c2a23025e1064d0fbc94c504e8b"
+}

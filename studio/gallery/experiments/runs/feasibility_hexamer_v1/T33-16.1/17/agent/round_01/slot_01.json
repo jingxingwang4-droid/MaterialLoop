@@ -1,0 +1,582 @@
+{
+  "sequences": {
+    "A": "SLILVYSTFPNKEEAIEIGIELLKKRLIACFNAFPIVSAYEENGEIKIREEWAAIFKTTEEKEKELYEELRKLHPYETPAIFTLKVENVLTEYMNWLRESV",
+    "B": "MPVIQTFVSTPLDKEKRDALAAVYRTITRTVLGKDPALVMMTFHDSTPMYFNGNTDPVACVRVEALGGYGPSEPEKVTAAVTAAITKECGIVADRIFVLYFSPLHCGWNGTNL"
+  },
+  "sequence_hash": "558669cf76e7f94f462d2ff2440f95e852e89d1ad264a4270815820ce1af9d96",
+  "mpnn_score": 1.3342,
+  "mpnn_global_score": 1.4534,
+  "mpnn_sequence_recovery": 0.3125,
+  "generation_status": "valid",
+  "scaffold": "T33-16.1",
+  "strategy": "agent",
+  "seed": 17,
+  "round": 1,
+  "action": "explore",
+  "parent_candidate_id": null,
+  "temperature": 0.25,
+  "fallback": false,
+  "sample": 2,
+  "candidate_id": "r01c02",
+  "generation_seed": 17001060,
+  "selection_status": "selected",
+  "fasta_path": "experiments/runs/feasibility_hexamer_v1/T33-16.1/17/agent/round_01/fasta/r01c02.fasta",
+  "slot": 1,
+  "logical_prediction": true,
+  "prediction_seconds": 124.05112807400292,
+  "prediction_seed": 17001061,
+  "prediction_log": "experiments/runs/feasibility_hexamer_v1/T33-16.1/17/agent/round_01/predictions/slot_01/boltz.log",
+  "physical_prediction": true,
+  "prediction_gpu": {
+    "seconds_after_torch_import": 116.38479679299053,
+    "peak_allocated_mib": 5440.11181640625,
+    "peak_reserved_mib": 6734.0,
+    "peak_process_rss_mib": 5374.78125,
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "pid": 28706,
+    "network": "remote sockets denied"
+  },
+  "prediction_status": "succeeded",
+  "structure_path": "experiments/runs/feasibility_hexamer_v1/T33-16.1/17/agent/round_01/predictions/slot_01/boltz_results_candidate/predictions/candidate/candidate_model_0.cif",
+  "confidence_path": "experiments/runs/feasibility_hexamer_v1/T33-16.1/17/agent/round_01/predictions/slot_01/boltz_results_candidate/predictions/candidate/confidence_candidate_model_0.json",
+  "pae_path": "experiments/runs/feasibility_hexamer_v1/T33-16.1/17/agent/round_01/predictions/slot_01/boltz_results_candidate/predictions/candidate/pae_candidate_model_0.npz",
+  "mapping": {
+    "A": "B",
+    "B": "C",
+    "C": "A",
+    "D": "D",
+    "E": "F",
+    "F": "E"
+  },
+  "align_rotation": [
+    [
+      0.7435468647037163,
+      0.38156963547849143,
+      -0.5491290133202626
+    ],
+    [
+      -0.06609645847754841,
+      0.8591261785757295,
+      0.5074775536539428
+    ],
+    [
+      0.6654091359201495,
+      -0.3410378608991611,
+      0.6640209780325657
+    ]
+  ],
+  "align_shift": [
+    17.08742427707949,
+    19.46332569043833,
+    15.598818674552161
+  ],
+  "rmsd_b_angstrom": 32.97225810448039,
+  "contact_precision": 0.0,
+  "contact_recall": 0.0,
+  "contact_f1": 0.0,
+  "target_contacts": [
+    [
+      "A",
+      37,
+      "D",
+      22
+    ],
+    [
+      "A",
+      39,
+      "D",
+      26
+    ],
+    [
+      "A",
+      45,
+      "D",
+      30
+    ],
+    [
+      "A",
+      45,
+      "D",
+      31
+    ],
+    [
+      "A",
+      45,
+      "D",
+      76
+    ],
+    [
+      "A",
+      45,
+      "D",
+      79
+    ],
+    [
+      "A",
+      45,
+      "D",
+      80
+    ],
+    [
+      "A",
+      46,
+      "D",
+      26
+    ],
+    [
+      "A",
+      46,
+      "D",
+      30
+    ],
+    [
+      "A",
+      47,
+      "D",
+      26
+    ],
+    [
+      "A",
+      47,
+      "D",
+      80
+    ],
+    [
+      "A",
+      48,
+      "D",
+      22
+    ],
+    [
+      "A",
+      48,
+      "D",
+      23
+    ],
+    [
+      "A",
+      48,
+      "D",
+      26
+    ],
+    [
+      "A",
+      50,
+      "D",
+      19
+    ],
+    [
+      "A",
+      50,
+      "D",
+      87
+    ],
+    [
+      "B",
+      11,
+      "E",
+      53
+    ],
+    [
+      "B",
+      12,
+      "D",
+      18
+    ],
+    [
+      "B",
+      12,
+      "D",
+      22
+    ],
+    [
+      "B",
+      13,
+      "D",
+      22
+    ],
+    [
+      "B",
+      13,
+      "D",
+      25
+    ],
+    [
+      "B",
+      13,
+      "D",
+      36
+    ],
+    [
+      "B",
+      13,
+      "E",
+      53
+    ],
+    [
+      "B",
+      16,
+      "D",
+      22
+    ],
+    [
+      "B",
+      16,
+      "D",
+      25
+    ],
+    [
+      "B",
+      16,
+      "D",
+      26
+    ],
+    [
+      "B",
+      17,
+      "D",
+      25
+    ],
+    [
+      "B",
+      17,
+      "D",
+      29
+    ],
+    [
+      "B",
+      17,
+      "D",
+      36
+    ],
+    [
+      "B",
+      20,
+      "D",
+      26
+    ],
+    [
+      "B",
+      20,
+      "D",
+      29
+    ],
+    [
+      "B",
+      20,
+      "D",
+      30
+    ],
+    [
+      "B",
+      20,
+      "D",
+      36
+    ],
+    [
+      "B",
+      21,
+      "D",
+      29
+    ],
+    [
+      "B",
+      24,
+      "D",
+      29
+    ],
+    [
+      "B",
+      24,
+      "D",
+      30
+    ]
+  ],
+  "lost_contacts": [
+    [
+      "A",
+      37,
+      "D",
+      22
+    ],
+    [
+      "A",
+      39,
+      "D",
+      26
+    ],
+    [
+      "A",
+      45,
+      "D",
+      30
+    ],
+    [
+      "A",
+      45,
+      "D",
+      31
+    ],
+    [
+      "A",
+      45,
+      "D",
+      76
+    ],
+    [
+      "A",
+      45,
+      "D",
+      79
+    ],
+    [
+      "A",
+      45,
+      "D",
+      80
+    ],
+    [
+      "A",
+      46,
+      "D",
+      26
+    ],
+    [
+      "A",
+      46,
+      "D",
+      30
+    ],
+    [
+      "A",
+      47,
+      "D",
+      26
+    ],
+    [
+      "A",
+      47,
+      "D",
+      80
+    ],
+    [
+      "A",
+      48,
+      "D",
+      22
+    ],
+    [
+      "A",
+      48,
+      "D",
+      23
+    ],
+    [
+      "A",
+      48,
+      "D",
+      26
+    ],
+    [
+      "A",
+      50,
+      "D",
+      19
+    ],
+    [
+      "A",
+      50,
+      "D",
+      87
+    ],
+    [
+      "B",
+      11,
+      "E",
+      53
+    ],
+    [
+      "B",
+      12,
+      "D",
+      18
+    ],
+    [
+      "B",
+      12,
+      "D",
+      22
+    ],
+    [
+      "B",
+      13,
+      "D",
+      22
+    ],
+    [
+      "B",
+      13,
+      "D",
+      25
+    ],
+    [
+      "B",
+      13,
+      "D",
+      36
+    ],
+    [
+      "B",
+      13,
+      "E",
+      53
+    ],
+    [
+      "B",
+      16,
+      "D",
+      22
+    ],
+    [
+      "B",
+      16,
+      "D",
+      25
+    ],
+    [
+      "B",
+      16,
+      "D",
+      26
+    ],
+    [
+      "B",
+      17,
+      "D",
+      25
+    ],
+    [
+      "B",
+      17,
+      "D",
+      29
+    ],
+    [
+      "B",
+      17,
+      "D",
+      36
+    ],
+    [
+      "B",
+      20,
+      "D",
+      26
+    ],
+    [
+      "B",
+      20,
+      "D",
+      29
+    ],
+    [
+      "B",
+      20,
+      "D",
+      30
+    ],
+    [
+      "B",
+      20,
+      "D",
+      36
+    ],
+    [
+      "B",
+      21,
+      "D",
+      29
+    ],
+    [
+      "B",
+      24,
+      "D",
+      29
+    ],
+    [
+      "B",
+      24,
+      "D",
+      30
+    ]
+  ],
+  "observed_contacts": 159,
+  "interface_iptm": 0.1353832334280014,
+  "global_iptm": 0.25860795378685,
+  "plddt": 0.5410471558570862,
+  "interface_plddt": 0.6313433316548666,
+  "clash_pairs": 3,
+  "q": 0.04772611591306377,
+  "evaluation_status": "valid",
+  "missing_contact_positions": {
+    "A": [
+      11,
+      12,
+      13,
+      16,
+      17,
+      20,
+      21,
+      24,
+      37,
+      39,
+      45,
+      46,
+      47,
+      48,
+      50
+    ],
+    "B": [
+      18,
+      19,
+      22,
+      23,
+      25,
+      26,
+      29,
+      30,
+      31,
+      36,
+      53,
+      76,
+      79,
+      80,
+      87
+    ]
+  },
+  "low_confidence_positions": {
+    "A": [
+      11,
+      12,
+      13,
+      16,
+      17,
+      20,
+      21,
+      24,
+      37,
+      39,
+      46,
+      47,
+      48,
+      50
+    ],
+    "B": [
+      36,
+      53,
+      76
+    ]
+  }
+}

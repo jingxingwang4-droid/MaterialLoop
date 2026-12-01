@@ -1,0 +1,45 @@
+{
+  "data_sha256": "02f433e06c07a3148c906256fe71eea360b61bafc7d56ea356ee703a6b4d8ce0",
+  "scope": "hexamer",
+  "archived_designs": 85,
+  "eligible_designs": 81,
+  "selected": [
+    {
+      "design_id": "T33-16.1",
+      "scaffold_id": "T33-16",
+      "source": "https://doi.org/10.5281/zenodo.8278877",
+      "archive_member": "RJdehaas-T33-design-models-603241a/T33-16.1.pdb",
+      "structure_path": "data/scaffolds/hexamer/T33-16.1/local_reference.pdb",
+      "component_a_sequence": "SLILVYSTFPNRTEAVTIGVKLLKKRLIACFNAFPIVSAYEEDGVIELKEEWAAIFKTTEEKEKELYEELRKLHPYETPAIFTLKVENVLTEYMNWLRESV",
+      "component_b_sequence": "MPVIQTFVSTPLDKEKREALALEYRVITETVLGKDPALVMMTFHDSTPMFFNGNTDPVACVRVEALGGYGPSEPEKVTRLVTKAITDICGIVADRIFVLYFSPLHCGWNGTNL",
+      "length_a": 101,
+      "length_b": 113,
+      "experimental_status": "not_confirmed_in_screen",
+      "label_source": "PNAS SI Fig. S3, SI panel 2; https://doi.org/10.1073/pnas.2314646121",
+      "notes": "Primary 76-design experimental screen",
+      "primary_screen": "1",
+      "pdb_experimental": "",
+      "sequence_matches_table_s2": true,
+      "table_s2_pages": "17"
+    },
+    {
+      "design_id": "T33-17.1",
+      "scaffold_id": "T33-17",
+      "source": "https://doi.org/10.5281/zenodo.8278877",
+      "archive_member": "RJdehaas-T33-design-models-603241a/T33-17.1.pdb",
+      "structure_path": "data/scaffolds/hexamer/T33-17.1/local_reference.pdb",
+      "component_a_sequence": "SLILVYSTFPDLVSAIAIGIKLLEKRLIACFNAFPITSVYWWKGEIRVEKETAAIFKTTEEKEKELYEELRKLHPYETPAIFTLKVENVLTEYMNWLRESV",
+      "component_b_sequence": "VYMVYVSQGRLTPEQKAAVARAIVDAHRALTGTQHFLAQVNFQEQPKGNVFLGGKRQDGNTIFVHGLHREGRSADLKGQLARDIILLVSAAADIPEKHIWVYFGEMPAQQMVEYGRE",
+      "length_a": 101,
+      "length_b": 117,
+      "experimental_status": "not_confirmed_in_screen",
+      "label_source": "PNAS SI Fig. S3, SI panel 2; https://doi.org/10.1073/pnas.2314646121",
+      "notes": "Primary 76-design experimental screen",
+      "primary_screen": "1",
+      "pdb_experimental": "",
+      "sequence_matches_table_s2": true,
+      "table_s2_pages": "17"
+    }
+  ],
+  "selection": "Complete fixed-scope coordinate and symmetry audit, then ascending A+B length and design ID, one per starting family. Assembly labels and model scores excluded."
+}

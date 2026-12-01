@@ -1,0 +1,114 @@
+{
+  "candidates": [
+    {
+      "sequences": {
+        "A": "SLILVYSTFPNEQEAVDIGVKLLEKRLIACFNAFPIVSAYEENGEIKIREEWAAIFKTTEEKEKELYEELRKLHPYETPAIFTLKVENVLTEYMNWLRESV",
+        "B": "MPVIQTFVSTPLDKEKRDALAAVYRQITRTVLGKDPALVMMTFHDSTPMYFNGNTDPVACVRVEALGGYGPSEPEQVTKAVTAAITEQCGIVADRIFVLYFSPLHCGWNGTNL"
+      },
+      "sequence_hash": "5fa5d53709ea022c7078a79f01e3a98f3ad7dee2e715eac096167ca088c4eb54",
+      "mpnn_score": 1.4078,
+      "mpnn_global_score": 1.4644,
+      "mpnn_sequence_recovery": 0.3438,
+      "generation_status": "valid",
+      "scaffold": "T33-16.1",
+      "strategy": "agent",
+      "seed": 17,
+      "round": 1,
+      "action": "explore",
+      "parent_candidate_id": null,
+      "temperature": 0.25,
+      "fallback": false,
+      "sample": 1,
+      "candidate_id": "r01c01",
+      "generation_seed": 17001060,
+      "selection_status": "outside_budget",
+      "fasta_path": "experiments/runs/feasibility_hexamer_v1/T33-16.1/17/agent/round_01/fasta/r01c01.fasta"
+    },
+    {
+      "sequences": {
+        "A": "SLILVYSTFPNKEEAIEIGIELLKKRLIACFNAFPIVSAYEENGEIKIREEWAAIFKTTEEKEKELYEELRKLHPYETPAIFTLKVENVLTEYMNWLRESV",
+        "B": "MPVIQTFVSTPLDKEKRDALAAVYRTITRTVLGKDPALVMMTFHDSTPMYFNGNTDPVACVRVEALGGYGPSEPEKVTAAVTAAITKECGIVADRIFVLYFSPLHCGWNGTNL"
+      },
+      "sequence_hash": "558669cf76e7f94f462d2ff2440f95e852e89d1ad264a4270815820ce1af9d96",
+      "mpnn_score": 1.3342,
+      "mpnn_global_score": 1.4534,
+      "mpnn_sequence_recovery": 0.3125,
+      "generation_status": "valid",
+      "scaffold": "T33-16.1",
+      "strategy": "agent",
+      "seed": 17,
+      "round": 1,
+      "action": "explore",
+      "parent_candidate_id": null,
+      "temperature": 0.25,
+      "fallback": false,
+      "sample": 2,
+      "candidate_id": "r01c02",
+      "generation_seed": 17001060,
+      "selection_status": "selected",
+      "fasta_path": "experiments/runs/feasibility_hexamer_v1/T33-16.1/17/agent/round_01/fasta/r01c02.fasta",
+      "slot": 1
+    },
+    {
+      "sequences": {
+        "A": "SLILVYSTFPNEDEAVSIGLKLLEKRLIACFNAFPIVSAYEEDGEIKVRQEWAAIFKTTEEKEKELYEELRKLHPYETPAIFTLKVENVLTEYMNWLRESV",
+        "B": "MPVIQTFVSTPLDKAKRDALAAVYRAITAEVLGKDPALVMMTFHDSTPMYFNGNTDPVACVRVEALGGYGPSEPERVTAAVTAAITAECGIVADRIFVLYFSPLHCGWNGTNL"
+      },
+      "sequence_hash": "c6d22b161f0189dfe09e6504358d440ff8d509878fd7aaecb715f1043b7a4bc9",
+      "mpnn_score": 1.4106,
+      "mpnn_global_score": 1.4634,
+      "mpnn_sequence_recovery": 0.25,
+      "generation_status": "valid",
+      "scaffold": "T33-16.1",
+      "strategy": "agent",
+      "seed": 17,
+      "round": 1,
+      "action": "explore",
+      "parent_candidate_id": null,
+      "temperature": 0.25,
+      "fallback": false,
+      "sample": 3,
+      "candidate_id": "r01c03",
+      "generation_seed": 17001060,
+      "selection_status": "outside_budget",
+      "fasta_path": "experiments/runs/feasibility_hexamer_v1/T33-16.1/17/agent/round_01/fasta/r01c03.fasta"
+    },
+    {
+      "sequences": {
+        "A": "SLILVYSTFPNKDEAISIGIRLLEKRLIACFNAFPIVSAYEEDGEIVIDEEWAAIFKTTEEKEKELYEELRKLHPYETPAIFTLKVENVLTEYMNWLRESV",
+        "B": "MPVIQTFVSTPLDKEKRDALAAVYRAITETVLGKDPALVMMTFHDSTPMYFNGNTDPVACVRVEALGGYGPSEPERVTARVTAAITRYCGIVADRIFVLYFSPLHCGWNGTNL"
+      },
+      "sequence_hash": "1bfd6d9cc3a3a86bd26cf2e0a24af598d01ff449dbe9b80e3682391e0ffc74eb",
+      "mpnn_score": 1.3736,
+      "mpnn_global_score": 1.4579,
+      "mpnn_sequence_recovery": 0.3125,
+      "generation_status": "valid",
+      "scaffold": "T33-16.1",
+      "strategy": "agent",
+      "seed": 17,
+      "round": 1,
+      "action": "explore",
+      "parent_candidate_id": null,
+      "temperature": 0.25,
+      "fallback": false,
+      "sample": 4,
+      "candidate_id": "r01c04",
+      "generation_seed": 17001060,
+      "selection_status": "outside_budget",
+      "fasta_path": "experiments/runs/feasibility_hexamer_v1/T33-16.1/17/agent/round_01/fasta/r01c04.fasta"
+    }
+  ],
+  "resources": {
+    "seconds_after_torch_import": 6.553900832019281,
+    "peak_allocated_mib": 663.3837890625,
+    "peak_reserved_mib": 950.0,
+    "peak_process_rss_mib": 1595.84375,
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "pid": 28694,
+    "network": "remote sockets denied",
+    "wall_seconds": 14.1726986799913,
+    "log": "experiments/runs/feasibility_hexamer_v1/T33-16.1/17/agent/round_01/mpnn/proteinmpnn.log"
+  }
+}
